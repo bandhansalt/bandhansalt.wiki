@@ -1,0 +1,2 @@
+Elevate your culinary creations with our premium black salt, also known as Kala Namak. As a trusted black salt manufacturer, we meticulously source and process our salt to ensure exceptional quality and flavor. Our [black salt](https://pragatisalt.com/products.html) is rich in essential minerals and offers a distinctive taste that enhances various dishes.
+![black-salt](https://github.com/user-attachments/assets/c33f6e7c-abdb-441d-ae98-3690ff4695fa)

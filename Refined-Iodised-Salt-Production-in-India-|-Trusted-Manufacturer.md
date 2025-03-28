@@ -1,0 +1,2 @@
+​As a leading [salt manufacturer in India](https://pragatisalt.com/index.html), we specialize in producing high-quality refined iodised salt that meets stringent national standards. Our advanced production facilities ensure purity and consistency, catering to both domestic and international markets. Partner with us for reliable supply and exceptional service in the refined iodised salt industry.
+![Bandhan_Fortified_Salt](https://github.com/user-attachments/assets/914a26f7-c99f-4f8d-9146-1fc4d5aaf16d)

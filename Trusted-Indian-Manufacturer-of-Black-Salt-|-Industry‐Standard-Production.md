@@ -1,0 +1,3 @@
+Looking for a trusted Indian manufacturer of black salt? We specialize in producing premium-quality [black salt](https://pragatisalt.com/infrasturcture.html) using advanced, industry-standard processes to ensure purity, consistency, and flavor. With a strong reputation for reliability and bulk supply capabilities, we cater to domestic and international markets. Our [black salt](https://pragatisalt.com/infrasturcture.html) is carefully sourced, hygienically processed, and rigorously tested to meet the highest standards
+
+![images (1)](https://github.com/user-attachments/assets/30668fba-40de-4bd4-aff8-8013058e21a0)

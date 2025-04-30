@@ -1,0 +1,2 @@
+As a leading [salt manufacturer in India](https://pragatisalt.com/products.html), we specialize in producing high-quality iodised and industrial salts for diverse applications. Our state-of-the-art production facilities ensure that all products meet stringent quality standards, making us a trusted supplier for both domestic and international markets.
+![infrastructure_img2](https://github.com/user-attachments/assets/38a19153-3587-4c57-9e00-3b01b30f2b55)

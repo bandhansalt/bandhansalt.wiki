@@ -1,0 +1,2 @@
+Pragati Salt (India) Pvt. Ltd. is a leading [Salt Manufacturer in India](https://pragatisalt.com/products.html), specializing in high-quality refined iodized salt, double fortified salt, industrial salt, rock salt, and black salt. With a state-of-the-art vertical salt refinery in Nawa City, Rajasthan, the company ensures purity and quality in every product.
+![infrastructure_img2](https://github.com/user-attachments/assets/3ead897d-16f9-4a28-bcbd-50562bc53b5c)
